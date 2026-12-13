@@ -1,4 +1,4 @@
-[![License: LGPL v2.1](https://img.shields.io/badge/License-LGPL%20v2.1-blue.svg)](License)
+[![License: LGPL v2.1](https://img.shields.io/badge/License-LGPL%20v2.1-blue.svg)](LICENSE)
 
 # tfvc-scheduler — TFVC Sync Scheduler
 
